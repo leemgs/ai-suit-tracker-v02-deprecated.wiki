@@ -53,7 +53,7 @@ CourtListener/RECAP 등에서 **실제로 확보한 해당 소송의 공식 법�
 | 뉴스 5건 / RECAP 3건 | 일부 사건은 이미 공식 소장(법원 문서)까지 확보됨 |
 | 뉴스 0건 / RECAP 2건 | 기사 없이 조용히 진행된 실제 소송이 존재함 |
 
-### 용어
+## 🧠 용어
 * RECAP:  PACER를 (Public Access to Court Electronic Records, 유료) 거꾸로 쓴 이름 (PACER → RECAP) 입니다. RECAP은 미국 PACER 법원 기록을 무료로 공개하는 아카이브 프로젝트 이름입니다. RECAP은 CourtListener라는 법률 데이터 플랫폼에 통합되어 있습니다.
 
 
