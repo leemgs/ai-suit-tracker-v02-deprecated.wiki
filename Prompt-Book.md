@@ -1,4 +1,7 @@
-## ChatGPT 5.2 
+## Prompt 20060203.2158
+* ChatGPT 5.2: ****O
+* Claude 4.6 : *****O
+* Gemini 3 fast: **OOO
 ```
 $ wget https://github.com/leemgs/ai-law-suit-tracker-v02/issues/94
 Copy& paste crawled contents here.
