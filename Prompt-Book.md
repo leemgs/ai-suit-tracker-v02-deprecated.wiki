@@ -18,5 +18,7 @@ $ wget https://github.com/leemgs/ai-law-suit-tracker-v02/issues/94
 1. 📰 News  
 2. ⚖️ Cases (Courtlistener+RECAP)
 
-누락이 없도록 전체 로그를 스캔하여 재구성해.
+누락이 없도록 전체 내용들을 스캔하여 재구성하세요. 
+그리고, "가장 많이 반복된 키워드들"을 내림차순으로 최대 20개를 출력하세요. 
+
 ```
