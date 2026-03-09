@@ -5,7 +5,7 @@
 ```
 "$ wget https://github.com/leemgs/ai-law-suit-tracker-v02/issues/94" 명령을 수행하여
 해당 웹사이트의 모든 내용을 fetch/crawl 하세요. 
-그리고나서, 위의 내용 전체를 기준으로
+그리고나서, fetch/crawl한 내용 전체를 기준으로
 
 1) skip 이 포함된 행은 완전히 제외하고  
 2) 모든 실행 시점의 데이터를 통합하며  
