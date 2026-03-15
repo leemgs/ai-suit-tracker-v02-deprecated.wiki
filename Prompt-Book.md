@@ -3,7 +3,7 @@
 * ChatGPT 5.2: ****x
 * Gemini 3 fast: **xxx
 ```
-"$ wget https://github.com/leemgs/ai-law-suit-tracker-v02/issues/94" 명령을 수행하여
+"$ wget https://github.com/leemgs/ai-law-suit-tracker-v02/issues/131" 명령을 수행하여
 해당 웹사이트의 모든 내용을 fetch/crawl 하세요. 
 그리고나서, fetch/crawl한 내용 전체를 기준으로
 
@@ -15,8 +15,8 @@
 6) 원본 테이블 컬럼 구조를 절대 변경하지 말고  
 
 아래 2개 테이블로 완전하게 출력하세요. 
-1. 📰 News  
-2. ⚖️ Cases (Courtlistener+RECAP)
+1. 📰 News  <-- "위험도 예측 점수" 기준으로 내림차순 소팅할 것.
+2. ⚖️ Cases (Courtlistener+RECAP)  <-- "위험도" 기준으로 내림차순 소팅할 것.
 
 누락이 없도록 전체 내용들을 스캔하여 재구성하세요. 
 그리고, "가장 많이 반복된 키워드들"을 내림차순으로 최대 20개를 출력하세요. 
