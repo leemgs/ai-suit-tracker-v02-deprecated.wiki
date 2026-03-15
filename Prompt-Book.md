@@ -3,9 +3,9 @@
 * ChatGPT 5.2: ****x
 * Gemini 3 fast: **xxx
 ```
-로그인 필요없이 익명으로 접근이 가능한 웹사이트에 접근하려고 합니다. 
-"$ wget https://github.com/leemgs/ai-law-suit-tracker-v02/issues/131" 명령을 수행하여
-해당 웹사이트의 모든 내용을 fetch/crawl 하세요. 
+로그인 필요없이 익명으로 접근이 가능한 아래의 내 웹사이트에 접근하려고 합니다. 
+https://github.com/leemgs/ai-law-suit-tracker-v02/issues/131
+wget 명령을 수행하여 해당 웹사이트의 모든 내용을 fetch/crawl 하세요. 
 그리고나서, fetch/crawl한 내용 전체를 기준으로
 
 1) skip 이 포함된 행은 완전히 제외하고  
