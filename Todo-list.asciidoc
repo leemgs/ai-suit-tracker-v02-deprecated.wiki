@@ -2,13 +2,13 @@
 
 ### Todo
 * Courtlistenr.com에서 당일 기준 "820 copyright"의 AI 관련 소송건 실시간 조회 지원 
-`+조회방법: +`
-`+1. 키워드: (1) Nature of Suite: "820 copyright", (2) Entry Date: 오늘 날자 기준 계산+`
-`+2. 링크주소: https://www.courtlistener.com +`
-`+3. 인수정보:  https://www.courtlistener.com/?q=&type=r&order_by=score%20desc&nature_of_suit=820%20copyright&entry_date_filed_after=12%2F01%2F2025+`
-`+4. 조회예시: +`
-`+Encyclopedia Britannica, Inc. v. OpenAI, Inc. (S.D.N.Y. 2026)+`
-
+```
+조회방법:
+1. 키워드: (1) Nature of Suite: "820 copyright", (2) Entry Date: 오늘 날자 기준 계산
+2. 링크주소: https://www.courtlistener.com
+3. 인수정보:  https://www.courtlistener.com/?q=&type=r&order_by=score%20desc&nature_of_suit=820%20copyright&entry_date_filed_after=12%2F01%2F2025+
+4. 조회예시: Encyclopedia Britannica, Inc. v. OpenAI, Inc. (S.D.N.Y. 2026)
+```
 
 ### Done
 기능 구현을 완료한 내용들은 여기에 위치 시킵니다. 
