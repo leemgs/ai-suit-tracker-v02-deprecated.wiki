@@ -1,13 +1,27 @@
-### Action Items
+## Action Items
 
+### Todo 
+
+*  Courtlistenr.com에서 당일 기준 "820 copyright"의 AI 관련 소송건 실시간 조회 지원 
+조회방법: 
+1. 키워드: (1) Nature of Suite: "820 copyright", (2) Entry Date: 오늘 날자 기준 계산
+2. 링크주소: https://www.courtlistener.com 
+3. 인수정보:  https://www.courtlistener.com/?q=&type=r&order_by=score%20desc&nature_of_suit=820%20copyright&entry_date_filed_after=12%2F01%2F2025
+4. 조회예시: 
+Encyclopedia Britannica, Inc. v. OpenAI, Inc. (S.D.N.Y. 2026)
+
+
+
+
+--------
+
+### Done 
 
 * ​신규 이슈 (매일 최초 생성 시) 수집된 모든 정보를 전체 출력
 * ​후속 댓글 (지정 시간마다 업데이트 시) ​- 이전 내용과 비교하여 중복 데이터 제거
-
 * top3를 "820 copyright" 항목들만 출력하기
 * "820 copyright"는 score를 15 -> 30 으로 조정 고려, 
-
-* 이슈  close 하기전에  통합 테이블 출력하기.
+* 어제 날자의 Github Issue을  close 하기전에  전날의 내용들을 정리한 통합 테이블 출력기능 지원
 
 
 
