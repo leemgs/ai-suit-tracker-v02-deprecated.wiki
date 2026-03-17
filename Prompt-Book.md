@@ -2,6 +2,27 @@
 * Claude 4.6 : ******
 * ChatGPT 5.2: ****x
 * Gemini 3 fast: **xxx
+
+
+### csv포맷 엑셀자료 기반 월간 동향 보고서
+```
+첨부된 엑셀파일의 내용을 활용해서 2026년 x월달 소송사건들에 대한 인사이트를 제공할수 있는 보고서를 작성해.
+EU AI Act, 한국 AI 기본법, 삼성전자 제품에 미치는 영향, 시사점 등도 보고서에 포함해야 합니다.
+
+```
+
+### 특정 소송건 분석 리포트 
+```
+Encyclopedia Britannica et al. v. OpenAI
+1:26-cv-02097
+https://www.courtlistener.com/docket/72492986/encyclopedia-britannica-inc-v-openai-inc/
+
+이 소송건을 분석하고, 요약 보고서를 작성하세요. 
+EU AI Act, 한국 AI 기본법, 삼성전자 제품에 미치는 영향, 시사점 등도 보고서에 포함해야 합니다.
+```
+
+
+### Issue 당당일일 내용 분석 리포트 
 ```
 로그인 필요없이 익명으로 접근이 가능한 아래의 내 웹사이트에 접근하려고 합니다. 
 https://github.com/leemgs/ai-law-suit-tracker-v02/issues/131
